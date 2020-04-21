@@ -18,4 +18,4 @@ DATA ROW
 
 Data row merupakan sekumpulan baris data yang memuat beberapa variabel informasi. Tabel dibawah ini merupakan contoh data row. Data row dapat berasal dari satu atau beberapa tabel dalam sql, misalnya, atau berasal dari sumber lain misalnya API sebuah sistem atau file excel. Tahap pertama yang harus kita siapkan dalam visualisasi data adalah memastikan bahwa data yang kita miliki sudah dalam bentuk terstruktur dalam baris data.
 
-Bagian terpenting dari visualisasi data adalah menentukan problem statement. Problem statement tersebut merupakan panduan bagi kita untuk menentukan variabel yang diolah lebih lanjut. Problem statement juga menentukan algoritma yang kita gunakan untuk menghasilkan struktur data yang tepat.
+visualisai informasi itu sendiri berarti rekayasa dalam pembuatan gambar, diagram, grafik atau animasi untuk penampilan suatu informasi. Visualisasi informasi bisa digunakan sebagai bahan untuk memecahkan masalah melalui data data yang terkumpul sehingga dapat di perhitungkan + - minusnya untuk memecahkan suatu masalah
